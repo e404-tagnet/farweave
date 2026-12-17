@@ -1,0 +1,15 @@
+{
+  "sources": [
+    {
+      "id": "example-feed",
+      "enabled": false,
+      "url": "https://example.invalid/feed.xml",
+      "licence": "RECORD THE LICENCE OR TERMS URL HERE",
+      "attribution": "Name of publisher",
+      "reformatting_allowed": false,
+      "route": "news/example",
+      "title": "EXAMPLE",
+      "max_items": 8
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+/* Copyright (C) 2026 e404-tagnet
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ *
+ * This file is part of Farweave (placeholder name).
+ *
+ * Farweave is free software: you can redistribute it and/or modify it under the
+ * terms of the GNU Affero General Public License as published by the Free Software
+ * Foundation, either version 3 of the License, or (at your option) any later version.
+ *
+ * Farweave is distributed in the hope that it will be useful, but WITHOUT ANY
+ * WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+ * PARTICULAR PURPOSE. See the GNU Affero General Public License for more details.
+ *
+ * You should have received a copy of the GNU Affero General Public License along with
+ * Farweave. If not, see <https://www.gnu.org/licenses/>.
+ */
+
+:root{--bg:#1e1e1e;--fg:#d4d4d4;--kw:#569cd6;--ty:#4ec9b0;--st:#ce9178;--cm:#6a9955;--nm:#b5cea8;--fn:#dcdcaa;--pn:#c586c0;--line:#333}
+:root[data-theme=light]{--bg:#fafafa;--fg:#24292e;--kw:#0000ff;--ty:#267f99;--st:#a31515;--cm:#008000;--nm:#098658;--fn:#795e26;--pn:#af00db;--line:#ddd}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.45 ui-monospace,SFMono-Regular,Consolas,monospace}
+.fw-page{display:block;box-sizing:content-box;width:calc(var(--fw-cols) * 1ch);max-width:calc(100vw - 32px);margin:16px auto;padding:12px;border:1px solid var(--line);overflow-x:auto}
+.fw-row{white-space:pre;min-height:1.45em}
+.fw-kw{color:var(--kw)}.fw-ty{color:var(--ty)}.fw-st{color:var(--st)}.fw-cm{color:var(--cm)}
+.fw-nm{color:var(--nm)}.fw-fn{color:var(--fn)}.fw-pn{color:var(--pn)}
+.fw-link{text-decoration:underline;text-underline-offset:3px}.fw-link:focus-visible{outline:2px solid var(--kw)}
+.fw-footer{max-width:calc(100vw - 32px);margin:8px auto;text-align:center;color:var(--cm);font-size:13px}
+@media (prefers-reduced-motion:no-preference){.fw-page{transition:background .2s}}

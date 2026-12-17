@@ -1,0 +1,31 @@
+{
+  "farweave": "0.1",
+  "route": "about",
+  "title": "ABOUT",
+  "updated": "2026-12-16T12:00Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "About"
+    },
+    {
+      "type": "field",
+      "key": "status",
+      "value": "Hobby project, not affiliated with the BBC."
+    },
+    {
+      "type": "field",
+      "key": "licence",
+      "value": "To be decided (AGPL-3.0-or-later or GPL-3.0-or-later)."
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": "home",
+          "to": "index"
+        }
+      ]
+    }
+  ]
+}

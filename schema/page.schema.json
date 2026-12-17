@@ -1,0 +1,163 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "farweave-page-0.1",
+  "title": "Farweave page v0.1",
+  "type": "object",
+  "required": [
+    "farweave",
+    "route",
+    "blocks"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "farweave": {
+      "const": "0.1"
+    },
+    "route": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(/[a-z0-9-]+)*$"
+    },
+    "title": {
+      "type": "string",
+      "maxLength": 40
+    },
+    "updated": {
+      "type": "string"
+    },
+    "grid": {
+      "type": "object",
+      "required": [
+        "cols"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "cols": {
+          "type": "integer",
+          "minimum": 32,
+          "maximum": 120
+        }
+      }
+    },
+    "blocks": {
+      "type": "array",
+      "maxItems": 200,
+      "items": {
+        "oneOf": [
+          {
+            "type": "object",
+            "required": [
+              "type",
+              "text"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "type": {
+                "const": "heading"
+              },
+              "text": {
+                "type": "string",
+                "maxLength": 40
+              }
+            }
+          },
+          {
+            "type": "object",
+            "required": [
+              "type",
+              "key",
+              "value"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "type": {
+                "const": "field"
+              },
+              "key": {
+                "type": "string",
+                "pattern": "^[A-Za-z_][A-Za-z0-9_]*$",
+                "maxLength": 24
+              },
+              "value": {
+                "type": "string",
+                "maxLength": 500
+              },
+              "source": {
+                "type": "string",
+                "maxLength": 120
+              }
+            }
+          },
+          {
+            "type": "object",
+            "required": [
+              "type",
+              "text"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "type": {
+                "const": "text"
+              },
+              "text": {
+                "type": "string",
+                "maxLength": 1000
+              }
+            }
+          },
+          {
+            "type": "object",
+            "required": [
+              "type",
+              "text"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "type": {
+                "const": "note"
+              },
+              "text": {
+                "type": "string",
+                "maxLength": 300
+              }
+            }
+          },
+          {
+            "type": "object",
+            "required": [
+              "type",
+              "items"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "type": {
+                "const": "links"
+              },
+              "items": {
+                "type": "array",
+                "maxItems": 9,
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "label",
+                    "to"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "label": {
+                      "type": "string",
+                      "maxLength": 24
+                    },
+                    "to": {
+                      "type": "string",
+                      "pattern": "^[a-z0-9]+(/[a-z0-9-]+)*$"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

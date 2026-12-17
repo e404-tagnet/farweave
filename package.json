@@ -1,0 +1,13 @@
+{
+  "name": "farweave",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Placeholder name. Text-grid page format and renderer.",
+  "scripts": {
+    "test": "node test/test.mjs",
+    "validate": "python3 tools/validate.py",
+    "serve": "python3 -m http.server 8000"
+  },
+  "license": "AGPL-3.0-or-later"
+}

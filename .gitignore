@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Editors
+.DS_Store
+*.swp
+*~
+.vscode/
+.idea/
+
+# Build artifacts / generated
+*.zip

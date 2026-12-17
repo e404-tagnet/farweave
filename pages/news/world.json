@@ -1,0 +1,48 @@
+{
+  "farweave": "0.1",
+  "route": "news/world",
+  "title": "WORLD",
+  "updated": "2026-12-16T12:00Z",
+  "grid": {
+    "cols": 64
+  },
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "World sample"
+    },
+    {
+      "type": "field",
+      "key": "h1",
+      "value": "Sample headline one, long enough to wrap across more than one line of the grid",
+      "source": "Sample source A"
+    },
+    {
+      "type": "field",
+      "key": "h2",
+      "value": "Sample headline two",
+      "source": "Sample source B"
+    },
+    {
+      "type": "text",
+      "text": "This block shows how longer body text is laid out as a comment so it reads as part of the page personality."
+    },
+    {
+      "type": "note",
+      "text": "Tags like <script> are escaped and shown as plain text."
+    },
+    {
+      "type": "links",
+      "items": [
+        {
+          "label": "home",
+          "to": "index"
+        },
+        {
+          "label": "about",
+          "to": "about"
+        }
+      ]
+    }
+  ]
+}
